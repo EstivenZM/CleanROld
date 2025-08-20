@@ -1,0 +1,50 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-weight: bold;
+}
+
+:root{
+    --primary-color: #5b13ea;
+    --secondary-color: #040404;
+}
+
+.container{
+    background-color: var(--secondary-color);
+    padding: 20px;
+    width: 350px;
+    border-radius: 20px;
+    
+}
+
+form{
+    color: var(--primary-color);
+}
+
+.form-control{
+    background-color: var(--primary-color) ;
+    border: none ;
+    border-radius: 20px;
+}
+
+.btn{
+    background-color: var(--primary-color);
+    border-radius: 20px;
+    color: var(--secondary-color);
+    font-weight: bold;
+}
+
+.btn:hover{
+    background-color: var(--secondary-color);
+    color: var(--primary-color);
+    border: 1px solid var(--primary-color);
+}
+
+main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100vw;
+    height: 100vh;
+
+}
