@@ -1,0 +1,91 @@
+/* Google font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+/** - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  **/
+
+body {
+    font-family: 'Poppins', sans-serif;
+}
+
+/** - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  **/
+
+.d-flex {
+    background-color: #1B1F22 !important;
+}
+
+/** - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  **/
+
+.log {
+    position: absolute;
+    top: 0;
+    left: 1;
+    padding: 1px;
+}
+.log img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 5%;
+}
+
+/** - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  **/
+
+h2, 
+label {
+    color: #ffffff !important;
+}
+
+/** - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  **/
+
+.card {
+    background-color: #1B1F22 !important;
+    border: solid 5px #8244ff !important;
+}
+
+/** - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  **/
+
+input {
+    cursor: pointer;
+    background-color: #1B1F22 !important;
+    color: #5b13ea !important;
+    opacity: 2; 
+    outline: none !important;
+}
+::placeholder {
+    color: #ffffff !important;
+    font-style: italic;
+}
+input[type="email"]:focus,
+input[type = "password"]:focus {
+    border: solid 2px #8244ff !important;
+}
+
+/** - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  **/
+
+.btn {
+    background-color: #5b13ea;
+    color: white;
+}
+.btn:hover {
+    background-color: #8244ff;
+}
+
+
+/** - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  **/
+
+/* Animación de entrada */
+.card {
+    animation: fadeIn 0.8s ease-in-out;
+}
+
+.log img {
+    animation: fadeIn 0.8s ease-in-out;
+}
+
+/** - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  **/
+/* Animación de entrada. / Entrance animation. */
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
