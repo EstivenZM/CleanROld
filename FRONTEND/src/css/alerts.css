@@ -1,0 +1,23 @@
+body {
+  background-color: #1B1F22;
+}
+.header, .footer {
+  background-color: #6a0dad; 
+  border-radius: 20px;
+  padding: 10px 15px;
+  color: #fff;
+}
+
+.btn-custom {
+  background-color: #1B1F22;
+  color: white;
+  border-radius: 15px;
+  padding: 5px 15px;
+  font-weight: bold;
+  border: none;
+}
+
+.btn-custom:hover {
+    background-color: #8244ff;
+}
+   
