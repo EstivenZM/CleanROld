@@ -1,42 +1,57 @@
 <!DOCTYPE html>
 <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <!-- Bootstrap CSS implementation -->
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+        <!-- Pure CSS implementation -->
+        <link rel="stylesheet" href="./src/css/index.css">
+        <!-- Pure JS implementation -->
+        <script src="./src/js/index.js" defer> </script>
+        <!-- Icon Page -->
+        <link rel="icon" href="./src/images/CleanR_log.png" type="image/x-icon">
+        <!-- Title Page -->
+        <title> CleanR | Inicio de Sesión </title>
+    </head>
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CleanR</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
-        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
-    <link rel="stylesheet" href="./src/css/style.css">
-</head>
+    <body class="d-flex justify-content-center align-items-center vh-100 bg-light">
 
-<body>
-
-    <main>
-        <div class="container">
-            <form>
-                <div class="d-flex justify-content-center">
-                    <h2>LOGO</h2>
-                </div>
-                <div class="mb-3">
-                    <label for="exampleInputEmail1" class="form-label">Correo</label>
-                    <input type="email" class="form-control" id="emailUser">
-                </div>
-                <div class="mb-3">
-                    <label for="exampleInputPassword1" class="form-label">Contraseña</label>
-                    <input type="password" class="form-control" id="passwordUser">
-                </div>
-                <div class="d-flex justify-content-center">
-                    <button type="button" class="btn">Ingresar</button>
-                </div>
-            </form>
+        <!-- Log Page -->
+        <div class="log">
+            <img src="./src/images/CleanR_log.png" alt="Logo_CleanR">
         </div>
-    </main>
 
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
-        integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
-        crossorigin="anonymous"></script>
-    <script src="./src/js/main.js"></script>
-</body>
+        <div class="card shadow-lg p-4 rounded-4" style="width: 22rem; border-top: 5px solid #5b13ea;">
+            <div class="card-body">
+                <!-- Card Title -->
+                <h2 class="text-center fw-semibold mb-4"> ¡Bienvenido a CleanR! </h2>
 
+                <form id="loginForm">
+                    <!-- Email Input -->
+                    <div class="mb-3">
+                        <label for="email" class="form-label"> Correo:  </label>
+                        <input type="email" class="form-control" id="email" name="email"
+                            placeholder="Ingrese su correo...">
+                    </div>
+
+                    <!-- Password Input -->
+                    <div class="mb-3">
+                        <label for="password" class="form-label"> Contraseña: </label>
+                        <input type="password" class="form-control" id="password" name="password"
+                            placeholder="Ingrese su contraseña...">
+                    </div>
+
+                    <!-- Login Button -->
+                    <button type="submit" class="btn w-100"> Ingresar </button>
+                </form>
+
+            </div>
+        </div>
+
+        <!-- Bootstrap JS implementation -->
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+        <!-- SweetAlert2 -->
+        <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    </body>
 </html>
