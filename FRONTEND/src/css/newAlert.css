@@ -1,0 +1,23 @@
+/* COLOR CUSTOMIZATION */
+.bg-purple {
+  background-color: #6f00ff !important;
+}
+
+/** - - - - - - - - - - - - - - - - - - - - - - - - - - -  **/
+
+/* COLOR FOR BUTTONS */
+.btn-purple {
+  background-color: #6f00ff;
+  color: #fff;
+}
+.btn-purple:hover {
+  background-color: #5200c9;
+}
+
+/** - - - - - - - - - - - - - - - - - - - - - - - - - - -  **/
+
+/* LOGO SETTINGS */
+header img {
+  height: 60px;
+  object-fit: contain;
+}
