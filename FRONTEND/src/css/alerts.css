@@ -1,11 +1,22 @@
 body {
   background-color: #1B1F22;
 }
-.header, .footer {
+.header, 
+.footer {
   background-color: #6a0dad; 
   border-radius: 20px;
   padding: 10px 15px;
   color: #fff;
+}
+
+.header {
+  display: flex;
+}
+
+.header img {
+  object-fit: cover;
+  width: 80px;
+  height: 80px;
 }
 
 .btn-custom {
